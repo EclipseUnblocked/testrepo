@@ -2,27 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Ruffle JS API</title>
-    <script src="/ruffle/ruffle.js"></script>
+    <title>Ruffle Embed</title>
+    <!-- Load Ruffle via CDN -->
+    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 </head>
 <body>
-    <!-- Container where the player will appear -->
-    <div id="ruffle-container" style="width: 800px; height: 600px;"></div>
-
-    <script>
-        window.RufflePlayer = window.RufflePlayer || {};
-        window.addEventListener("load", (event) => {
-            const ruffle = window.RufflePlayer.newest();
-            const player = ruffle.createPlayer();
-            const container = document.getElementById("ruffle-container");
-            
-            // Make the player fill the container
-            player.style.width = "100%";
-            player.style.height = "100%";
-            
-            container.appendChild(player);
-            player.load("movie.swf");
-        });
-    </script>
+    <!-- Standard Flash embed tag -->
+    <embed src="movie.swf" width="800" height="600"></embed>
 </body>
 </html>
